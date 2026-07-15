@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>La Milpa</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f0f0f;
+color:white;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 70px;
+background:rgba(0,0,0,.6);
+backdrop-filter:blur(8px);
+z-index:1000;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:#d6b05f;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-size:18px;
+transition:.4s;
+}
+
+nav a:hover{
+color:#d6b05f;
+}
+
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.7)),
+url("img/milpa.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:70px;
+text-shadow:3px 3px 20px black;
+}
+
+.hero p{
+margin-top:20px;
+font-size:22px;
+}
+
+.btn{
+display:inline-block;
+margin-top:40px;
+padding:15px 40px;
+background:#d6b05f;
+color:black;
+font-weight:bold;
+text-decoration:none;
+border-radius:50px;
+transition:.4s;
+}
+
+.btn:hover{
+background:white;
+transform:scale(1.08);
+}
+
+section{
+padding:90px 10%;
+}
+
+.titulo{
+text-align:center;
+font-size:45px;
+margin-bottom:50px;
+color:#d6b05f;
+}
+
+.card{
+display:flex;
+gap:40px;
+background:rgba(255,255,255,.08);
+border-radius:20px;
+overflow:hidden;
+margin-bottom:50px;
+box-shadow:0 10px 25px rgba(0,0,0,.4);
+}
+
+.card img{
+width:45%;
+object-fit:cover;
+}
+
+.texto{
+padding:35px;
+}
+
+.texto h2{
+color:#d6b05f;
+margin-bottom:20px;
+font-size:35px;
+}
+
+.texto p{
+font-size:18px;
+line-height:1.8;
+}
+
+.lista{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.item{
+background:linear-gradient(135deg,#2f6b2f,#7f5c29);
+padding:30px;
+border-radius:20px;
+text-align:center;
+transition:.4s;
+}
+
+.item:hover{
+transform:translateY(-8px);
+}
+
+.item h3{
+margin-bottom:15px;
+font-size:24px;
+}
+
+footer{
+background:black;
+padding:40px;
+text-align:center;
+}
+
+@media(max-width:900px){
+
+header{
+padding:20px;
+}
+
+nav{
+display:none;
+}
+
+.hero h1{
+font-size:45px;
+}
+
+.card{
+flex-direction:column;
+}
+
+.card img{
+width:100%;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🌾 La Milpa</div>
+
+<nav>
+
+<a href="#milpa">¿Qué es?</a>
+<a href="#cosecha">Cosechas</a>
+<a href="#trabajo">Actividades</a>
+<a href="#temporadas">Temporadas</a>
+<a href="#cruz">La Cruz</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>La Milpa</h1>
+
+<p>Tradición, cultura y agricultura de México</p>
+
+<a href="#milpa" class="btn">Conocer más</a>
+
+</div>
+
+</section>
+
+<section id="milpa">
+
+<h1 class="titulo">¿Qué es la Milpa?</h1>
+
+<div class="card">
+
+<img src="c:\Users\nahua\Downloads\WhatsApp Image 2026-07-14 at 9.34.34 PM (2).jpeg">
+
+<div class="texto">
+
+<h2>La Milpa</h2>
+
+<p>
+La milpa es un sistema agrícola tradicional de México utilizado desde la época prehispánica. En ella se cultivan diferentes plantas al mismo tiempo, principalmente maíz, frijol y calabaza. Este método ayuda a conservar la fertilidad del suelo, protege la biodiversidad y proporciona alimentos saludables para las familias.
+</p>
+
+</div>
+
+</div>
+
+</section>
+<section id="cosecha">
+
+<h1 class="titulo">¿Qué se cosecha en la milpa?</h1>
+
+<div class="lista">
+
+<div class="item">
+<h3>🌽 Maíz</h3>
+<p>Es el cultivo principal y el alimento más importante de la milpa.</p>
+</div>
+
+<div class="item">
+<h3>🫘 Frijol</h3>
+<p>Aporta proteínas y ayuda a enriquecer el suelo con nitrógeno.</p>
+</div>
+
+<div class="item">
+<h3>🎃 Calabaza</h3>
+<p>Sus hojas cubren el suelo y ayudan a conservar la humedad.</p>
+</div>
+
+<div class="item">
+<h3>🌶️ Chile</h3>
+<p>Se cultiva para consumo y como ingrediente tradicional de la comida mexicana.</p>
+</div>
+
+<div class="item">
+<h3>🍅 Tomate</h3>
+<p>En algunas regiones también se cultiva junto con los demás alimentos.</p>
+</div>
+
+<div class="item">
+<h3>🥬 Quelites</h3>
+<p>Son plantas comestibles como la verdolaga y el quintonil.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="trabajo">
+
+<h1 class="titulo">¿Qué se hace en la milpa?</h1>
+
+<div class="card">
+
+<img src="c:\Users\nahua\Downloads\WhatsApp Image 2026-07-14 at 9.34.34 PM.jpeg">
+
+<div class="texto">
+
+<h2>Actividades</h2>
+
+<p>
+Durante el año se realizan diferentes actividades para cuidar la milpa:
+</p>
+
+<br>
+
+<ul style="line-height:2;font-size:18px;">
+<li>🌱 Preparar la tierra.</li>
+<li>🌽 Sembrar las semillas.</li>
+<li>💧 Regar cuando es necesario.</li>
+<li>🌿 Limpiar la maleza.</li>
+<li>🐞 Proteger los cultivos de plagas.</li>
+<li>🧺 Cosechar los productos.</li>
+<li>🌾 Guardar semillas para la siguiente siembra.</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="temporadas">
+
+<h1 class="titulo">Temporadas de siembra y cosecha</h1>
+
+<div class="card">
+
+<div class="texto">
+
+<h2>Calendario agrícola</h2>
+
+<p>
+
+🌧️ <b>Siembra:</b> Mayo y junio, cuando comienzan las lluvias.
+
+<br><br>
+
+🌽 <b>Cosecha:</b> De septiembre a noviembre, dependiendo del clima y la región.
+
+<br><br>
+
+🫘 El frijol y la calabaza también se cosechan durante este periodo.
+
+</p>
+
+</div>
+
+<img src="c:\Users\nahua\Downloads\OIP (1).jpg">
+
+</div>
+
+</section>
+<section id="cruz">
+
+<h1 class="titulo">¿Por qué se coloca una cruz en la milpa?</h1>
+
+<div class="card">
+
+<img src="c:\Users\nahua\Downloads\OIP.jpg" alt="Cruz en la milpa">
+
+<div class="texto">
+
+<h2>La cruz en la milpa</h2>
+
+<p>
+En muchas comunidades de México se coloca una cruz en la milpa como una tradición que une las creencias religiosas y las costumbres ancestrales.
+</p>
+
+<br>
+
+<p>
+La cruz representa la protección de los cultivos. Los agricultores la colocan para pedir buenas lluvias, una cosecha abundante y para proteger la milpa de plagas, enfermedades y fenómenos naturales.
+</p>
+
+<br>
+
+<p>
+También es una forma de agradecer a Dios y a la naturaleza por los alimentos que produce la tierra.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="importancia">
+
+<h1 class="titulo">Importancia de la Milpa</h1>
+
+<div class="lista">
+
+<div class="item">
+<h3>🌽 Alimentación</h3>
+<p>Proporciona alimentos saludables para las familias.</p>
+</div>
+
+<div class="item">
+<h3>🌿 Biodiversidad</h3>
+<p>Conserva muchas especies de plantas y animales.</p>
+</div>
+
+<div class="item">
+<h3>🌎 Medio ambiente</h3>
+<p>Ayuda a cuidar el suelo y favorece la agricultura sostenible.</p>
+</div>
+
+<div class="item">
+<h3>🏛 Cultura</h3>
+<p>Mantiene vivas las tradiciones y conocimientos de los pueblos originarios.</p>
+</div>
+
+<div class="item">
+<h3>👨‍🌾 Economía</h3>
+<p>Es una fuente de alimento e ingresos para muchas familias campesinas.</p>
+</div>
+
+<div class="item">
+<h3>❤️ Identidad</h3>
+<p>La milpa forma parte de la historia y la identidad de México.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="galeria">
+
+<h1 class="titulo">Galería</h1>
+
+<div class="lista">
+
+<img src="c:\Users\nahua\Downloads\WhatsApp Image 2026-07-14 at 9.34.34 PM (6).jpeg" style="width:100%;border-radius:20px;">
+<img src="c:\Users\nahua\Downloads\WhatsApp Image 2026-07-14 at 9.34.34 PM (5).jpeg" style="width:100%;border-radius:20px;">
+<img src="c:\Users\nahua\Downloads\WhatsApp Image 2026-07-14 at 9.34.34 PM (4).jpeg" style="width:100%;border-radius:20px;">
+<img src="c:\Users\nahua\Downloads\OIP.jpg" style="width:100%;border-radius:20px;">
+
+</div>
+
+</section>
+
+<footer>
+
+<h2 style="color:#d6b05f;">🌾 El Cendero </h2>
+
+<p style="margin-top:15px;">
+El Cendero representa una tradición agrícola que cultiva las tradiciones alos universitarios.
+</p>
+
+<br>
+
+<p>
+El Cendero © 2026
+</p>
+
+</footer>
+
+</body>
+</html>
